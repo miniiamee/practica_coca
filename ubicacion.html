@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Coca-Cola - Ubicaciones</title>
+  <link rel="stylesheet" href="estilos.css">
+  <style>
+    /* Contenedor de imágenes de ubicaciones */
+    .ubicaciones-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: space-around;
+      margin-top: 20px;
+    }
+
+    .ubicacion {
+      background-color: #fff;
+      width: 300px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      overflow: hidden;
+      text-align: center;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .ubicacion:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    }
+
+    .ubicacion img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .ubicacion h2 {
+      color: #e4002b;
+      font-family: 'Playfair Display', serif;
+      margin: 10px 0 5px 0;
+      font-size: 20px;
+    }
+
+    .ubicacion p {
+      font-size: 14px;
+      padding: 0 10px 10px 10px;
+      color: #555;
+    }
+
+    /* Título de sección */
+    .ubicaciones-title {
+      text-align: center;
+      font-size: 28px;
+      font-family: 'Playfair Display', serif;
+      color: #e4002b;
+      margin-top: 20px;
+      text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+    }
+  </style>
+</head>
+<body>
+  <div id="contenedor">
+    <!-- Header -->
+    <header>
+      <div id="logo">
+        <img src="logococa.png" width="100" height="100">
+      </div>
+      <div id="slogan">COCA-COLA: Destapando Felicidad</div>
+    </header>
+
+    <!-- Navegación -->
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="somos.html">Quiénes Somos</a>
+      <a href="servicios.html">Productos</a>
+      <a href="ubicacion.html">Ubicación</a>
+    </nav>
+
+    <!-- Aside -->
+    <aside>
+      <p><b>Explora nuestras ubicaciones:</b></p>
+      <ul>
+        <li><a href="#">México</a></li>
+        <li><a href="#">Veracruz</a></li>
+        <li><a href="#">Puebla</a></li>
+        <li><a href="#">Tamaulipas</a></li>
+        <li><a href="#">Ciudad valles S.L.P</a></li>
+      </ul>
+    </aside>
+
+    <!-- Sección principal -->
+    <section>
+      <h1 class="ubicaciones-title">Nuestras Ubicaciones</h1>
+
+      <div class="ubicaciones-container">
+        <!-- Ubicación principal México -->
+        <div class="ubicacion">
+          <img src="mexico.png" alt="Sede México">
+          <h2>Sede México</h2>
+          <p>La sede principal en México, donde se coordina la distribución y logística nacional.</p>
+        </div>
+
+        <!-- Otras ubicaciones -->
+        <div class="ubicacion">
+          <img src="veracruz.png" alt="Sede Veracruz">
+          <h2>Veracruz</h2>
+          <p>Ubicaciones estratégicas para la producción y distribución a nivel internacional.</p>
+        </div>
+
+        <div class="ubicacion">
+          <img src="pueblas.png" alt="Sede Puebla">
+          <h2>Puebla</h2>
+          <p>Centros de operaciones y plantas de embotellado.</p>
+        </div>
+
+        <div class="ubicacion">
+          <img src="tamaulipas.png" alt="Sede Tamaulipas">
+          <h2>Tamaulipas</h2>
+          <p>Plantas de producción y oficinas para coordinar la distribución en Tamaulipas.</p>
+        </div>
+
+        <div class="ubicacion">
+          <img src="valles.png" alt="Sede Ciudad valles S.L.P">
+          <h2>Ciudad Valles</h2>
+          <p>Oficinas y centros de distribución para atender el mercado.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <p>© Derechos reservados Coca-Cola Company america reyes</p>
+      <p>Contáctanos en info@coca-cola.com</p>
+    </footer>
+  </div>
+</body>
+</html>

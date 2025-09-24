@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Coca-Cola - Productos</title>
+  <link rel="stylesheet" href="estilos.css">
+  <style>
+    /* Contenedor de tarjetas de productos */
+    .productos-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: space-around;
+      margin-top: 20px;
+    }
+
+    .producto {
+      background-color: #fff;
+      width: 220px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      overflow: hidden;
+      text-align: center;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .producto:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    }
+
+    .producto img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .producto h2 {
+      color: #e4002b;
+      font-family: 'Playfair Display', serif;
+      margin: 10px 0 5px 0;
+      font-size: 20px;
+    }
+
+    .producto p {
+      font-size: 14px;
+      padding: 0 10px 10px 10px;
+      color: #555;
+    }
+
+    /* Título de sección */
+    .productos-title {
+      text-align: center;
+      font-size: 28px;
+      font-family: 'Playfair Display', serif;
+      color: #e4002b;
+      margin-top: 20px;
+      text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+    }
+
+    /* Video introductorio */
+    .video-productos {
+      width: 100%;
+      margin-top: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+  </style>
+</head>
+<body>
+  <div id="contenedor">
+    <!-- Header -->
+    <header>
+      <div id="logo">
+        <img src="logococa.png" width="100" height="100">
+      </div>
+      <div id="slogan">COCA-COLA: Destapando Felicidad</div>
+    </header>
+
+    <!-- Navegación -->
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="somos.html">Quiénes Somos</a>
+      <a href="servicios.html">Productos</a>
+      <a href="ubicacion.html">Ubicación</a>
+    </nav>
+
+    <!-- Aside -->
+    <aside>
+      <p><b>Explora más productos:</b></p>
+      <ul>
+        <li><a href="#">Refrescos</a></li>
+        <li><a href="#">Jugos y Té</a></li>
+        <li><a href="#">Agua</a></li>
+        <li><a href="#">Bebidas energéticas</a></li>
+        <li><a href="#">Promociones</a></li>
+      </ul>
+    </aside>
+
+    <!-- Sección principal -->
+    <section>
+      <h1 class="productos-title">Nuestros Productos</h1>
+
+      <!-- Video introductorio -->
+      <video class="video-productos" controls>
+        <source src="video.mp4" type="video/mp4">
+        
+      </video>
+
+      <!-- Contenedor de productos -->
+      <div class="productos-container">
+        <div class="producto">
+          <img src="coca4.png" alt="Coca-Cola clásica">
+          <h2>Coca-Cola Clásica</h2>
+          <p>La bebida original, refrescante y con el sabor único que todos conocen.</p>
+        </div>
+
+        <div class="producto">
+          <img src="coca5.png" alt="Coca-Cola Zero">
+          <h2>Coca-Cola Zero</h2>
+          <p>Disfruta el sabor de Coca-Cola sin azúcar y con cero calorías.</p>
+        </div>
+
+        <div class="producto">
+          <img src="fanta.png" alt="Fanta">
+          <h2>Fanta</h2>
+          <p>Bebidas frutales con sabores vibrantes, perfectas para cualquier momento.</p>
+        </div>
+
+        <div class="producto">
+          <img src="sprite.png" alt="Sprite">
+          <h2>Sprite</h2>
+          <p>Refrescante, con sabor a limón-lima, ideal para compartir con amigos.</p>
+        </div>
+
+        <div class="producto">
+          <img src="power.png" alt="Powerade">
+          <h2>Powerade</h2>
+          <p>Bebida deportiva que ayuda a mantener la energía y la hidratación.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <p>© Derechos reservados Coca-Cola America reyes</p>
+      <p>Contáctanos en info@coca-cola.com</p>
+    </footer>
+  </div>
+</body>
+</html>
